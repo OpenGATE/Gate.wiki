@@ -1,17 +1,3 @@
-# List of GATE functionalities that need to be fixed
-
-# List of Tools
-The Open Resources for GATE Monte Carlo simulations (Open-ReGate) will be used to share and document all necessary Tools.
-https://public.kitware.com/open-regate/index.php/Main_Page
-
-# List of validation tests
-| Test Name | Type of test | Description                         | Status | Who? | Deadline | Priority |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| TPS source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Open	| Loïc Grevillot | 10/1/2017 |	1 |
-| CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Adam? | 10/1/2017 |	1 |
-| Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Volunteer? | 10/1/2017 | 1 |
-| TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recaluclation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | 10/1/2017 | 1 |
-
 # List of users involved
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
@@ -22,3 +8,16 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 | The Christie Fundation Trust	| Manchster & London	| UK	| Adam Aitkenhead & Tracy Underwood |
 | PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
+# List of GATE functionalities that need to be fixed
+
+# List of validation tests
+| Test Name | Type of test | Description                         | Status | Who? | Deadline |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| TPS source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Open	| Loïc Grevillot | 10/1/2017 |
+| CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Adam? | 10/1/2017 |
+| Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Volunteer? | 10/1/2017 |
+| TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recaluclation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | 10/1/2017 |
+
+# List of Tools
+The Open Resources for GATE Monte Carlo simulations (Open-ReGate) will be used to share and document all necessary Tools.
+https://public.kitware.com/open-regate/index.php/Main_Page
