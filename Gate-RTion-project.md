@@ -1,4 +1,4 @@
-# List of users involved
+# List of involved users 
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
 | MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot, Alessio Elia, Hermann Fuchs |
