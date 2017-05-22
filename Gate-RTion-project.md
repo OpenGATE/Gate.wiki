@@ -6,5 +6,5 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 
 # List of validation tests
 
-# List of clincial users
+# List of users involved
 
