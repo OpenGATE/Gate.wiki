@@ -8,7 +8,7 @@
 | The Christie Fundation Trust	| Manchster & London	| UK	| Adam Aitkenhead & Tracy Underwood |
 | PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
-# List of GATE functionalities that need to be fixed
+# List of GATE functionalities to revise
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | To be investigated and fixed | Adam? | 10/1/2017 |
