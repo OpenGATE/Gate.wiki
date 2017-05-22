@@ -1,7 +1,7 @@
 # List of involved users 
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
-| MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot, Alessio Elia, Hermann Fuchs |
+| MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot, Alessio Elia, Antonio Carlino, Hermann Fuchs |
 | Skandion	| Uppsala	| Sweden	| David Boersma, Erik Almhagen |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
