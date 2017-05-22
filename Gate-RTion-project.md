@@ -6,7 +6,7 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 
 # List of validation tests
 | Test Name | Type of test | Description | Status | Who? | Deadline | Priority |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------------------------------- | ------------- | ------------- | ------------- | ------------- |
 | TPS source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Open	| Loïc Grevillot | 10/1/2017 |	1 |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Not started (Adam?) | 10/1/2017 |	1 |
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Not started (Volunteer?) | 10/1/2017 | 1 |
