@@ -1,5 +1,7 @@
 # List of GATE functionalities that need to be fixed
 
+|| dd || dd||
+
 | Functionality | Issue | Ticket number | Assigned Person | Deadline |
 | Functionality | Issue | Ticket number | Assigned Person | Deadline |
 
