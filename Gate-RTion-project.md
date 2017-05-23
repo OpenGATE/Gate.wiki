@@ -9,15 +9,14 @@
 | PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
 # List of GATE functionalities to revise
+### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
+
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | To be investigated and fixed | Adam? | 10/1/2017 |
 | TPS source modeling | Rotational issues between beam and Couch | #84 | Open | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot | 10/1/2017 |
 | | Code cleaning | | Open | Loïc Grevillot | | 10/1/2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Volunteer? | 10/1/2017 |
-
-# GATE/GEANT4/ROOT versions
-GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
 
 # List of validation tests
 | Test Name | Type of test | Description | Status | Who? | Deadline |
