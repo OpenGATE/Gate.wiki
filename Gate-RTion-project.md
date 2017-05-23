@@ -8,7 +8,7 @@
 | The Christie Fundation Trust	| Manchster & London	| UK	| Adam Aitkenhead & Tracy Underwood |
 | PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
-# List of GATE functionalities to revise
+# List of GATE functionalities to revise for release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
 
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Proposals | Who? | Deadline |
