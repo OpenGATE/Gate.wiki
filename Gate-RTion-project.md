@@ -25,5 +25,5 @@
 | TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recaluclation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | 10/1/2017 |
 
 # List of Tools
-The Open Resources for GATE Monte Carlo simulations (Open-ReGate) will be used to share and document all necessary Tools.
+The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
