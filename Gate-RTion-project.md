@@ -16,6 +16,9 @@
 | | Code cleaning | | Open | Loïc Grevillot | | 10/1/2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Volunteer? | 10/1/2017 |
 
+# GATE/GEANT4/ROOT versions
+GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
+
 # List of validation tests
 | Test Name | Type of test | Description | Status | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
