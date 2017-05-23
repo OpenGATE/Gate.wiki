@@ -17,7 +17,7 @@
 | HU to density/composition | interpolation issue | #37 | Open | To be investigated and fixed | Adam? | Oct. 2017 |
 | TPS source modeling | Rotational issues between beam and Couch | #84 | Open | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot/David Boersma  | Oct. 2017 |
 | | Absolute calibration in MU| | Open | Code cleaning | Loïc Grevillot/David Boersma | Oct. 2017 |
-| DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Volunteer? | Oct. 2017 |
+| DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
 
 # List of validation tests
 | Test Name | Type of test | Description | Status | Who? | Deadline |
