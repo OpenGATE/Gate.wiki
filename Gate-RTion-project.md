@@ -5,7 +5,8 @@
 | Skandion	| Uppsala	| Sweden	| David Boersma, Erik Almhagen |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
-| The Christie Fundation Trust	| Manchster & London	| UK	| Adam Aitkenhead & Tracy Underwood |
+| The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
+| UCL / UCLH | London | UK | Tracy Underwood |
 | PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
 # List of GATE functionalities to revise for release 1.0
