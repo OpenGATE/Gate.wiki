@@ -7,7 +7,6 @@
 | CAL	| Nice	| France	| Marie Vidal	|
 | The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
 | UCL / UCLH | London | UK | Tracy Underwood |
-| PSI	| Villigen	| Switzerland	| Previously (Adam Aitkenhead) - any successor?|
 
 # List of GATE functionalities to revise for release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
