@@ -1,3 +1,14 @@
+# Scope and objectives of the Project:
+The OpenGATE collaboration is willing to help clinical users setting-up GATE into the clinics.
+We are currently about 7 different ion therapy centers using, or about to use, GATE for clinical purposes.
+## The GATE-RTion project has 3 objectives:
+1. Providing a stable and long term GATE release, called GATE-RTion, having all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique. 
+2. Providing a collection of tools necessary for the clinical users to interface GATE with the clinical environment
+3. Developing guidelines for clinical users on how to implement GATE into the clinical routine using the provided tools
+
+We plan to release the first version of GATE-RTion by the end of 2017 with all proton functionalities validated. 
+Further releases will include carbon ion functionalities and other features.
+
 # List of involved clinical facilities and users
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
@@ -29,3 +40,4 @@
 # List of Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
+## ## 
