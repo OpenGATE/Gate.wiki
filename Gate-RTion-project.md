@@ -1,6 +1,6 @@
 # Scope and objectives of the Project:
 The OpenGATE collaboration is willing to help clinical users setting-up GATE into the clinics.
-We are currently about 7 different ion therapy centers using, or about to use, GATE for clinical purposes.
+We are currently about 6 different ion therapy centers using, or about to use, GATE for clinical purposes.
 ## The GATE-RTion project has 3 objectives:
 1. Providing a stable and long term GATE release, called GATE-RTion, having all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique. 
 2. Providing a collection of tools necessary for the clinical users to interface GATE with the clinical environment
