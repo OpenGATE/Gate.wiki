@@ -40,4 +40,9 @@ Further releases will include carbon ion functionalities and other features.
 # List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
+
+# Missing Tools
+* A tool to deal with the geometrical overlap between a range shifter and a CT image has been identified.
+* The pair David Sarrut/Ludovic De Marzi will work on development/Validation aspects of this tool.
+
 ## ## 
