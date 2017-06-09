@@ -37,7 +37,7 @@ Further releases will include carbon ion functionalities and other features.
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Erik/Marie | Oct. 2017 |
 | TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recaluclation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | Oct. 2017 |
 
-# List of Tools
+# List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
 ## ## 
