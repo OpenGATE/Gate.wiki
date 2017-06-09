@@ -43,6 +43,6 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 
 # Missing Tools
 * A tool to deal with the geometrical overlap between a range shifter and a CT image has been identified.
-* The pair David Sarrut/Ludovic De Marzi will work on development/Validation aspects of this tool.
+The pair David Sarrut/Ludovic De Marzi will work on development/Validation aspects of this tool.
 
 ## ## 
