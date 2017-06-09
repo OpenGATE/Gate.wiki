@@ -29,7 +29,7 @@ Further releases will include carbon ion functionalities and other features.
 | | Absolute calibration in MU| | Open | Code cleaning | Loïc Grevillot/David Boersma | Oct. 2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
 
-# List of validation tests
+# List of validation tests for release 1.0
 | Test Name | Type of test | Description | Status | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | TPS source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Open	| Loïc Grevillot | Oct. 2017 |
@@ -44,5 +44,16 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 # Missing Tools
 * A tool to deal with the geometrical overlap between a range shifter and a CT image has been identified.
 The pair David Sarrut/Ludovic De Marzi will work on development/Validation aspects of this tool.
+
+# Release plan and future developments:
+### Release plan
+The proposed release plan below provides only the main objectives:
+* GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
+* GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
+### Future developments
+New functionalities provided by the members of the OpenGATE collaboration will be available in the standard GATE release, however they will only be part of a new GATE-RTion release if clinical user interest is raised and common effort agreed with the uses to validate the features.
+The developments listed below have been identified of potentially interest for the clinical users in future: 
+* RBE modeling and implementation of the MKM model (Lydia Maigne)
+* 4D simulations including 4D CT and 4D treatment delivery (David Boersma) 
 
 ## ## 
