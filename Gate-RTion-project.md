@@ -29,6 +29,7 @@ Further releases will include carbon ion functionalities and other features.
 | | Absolute calibration in MU| | Open | Code cleaning | Loïc Grevillot/David Boersma | Oct. 2017 |
 | | JASON file implementation| | Open | new feature | David Sarrut/David Boersma | Oct. 2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
+| RangeShifter overlap on CT geometries | new (Ludo input) | - | Open | David S. will follow-up some proposals from Brest group | David Sarrut | Oct. 2017 |
 
 # List of validation tests for release 1.0
 | Test Name | Type of test | Description | Status | Who? | Deadline |
@@ -36,15 +37,12 @@ Further releases will include carbon ion functionalities and other features.
 | TPS source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Open	| Loïc Grevillot | Oct. 2017 |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Adam? David B. (with student) | Oct. 2017 |
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Erik/Marie | Oct. 2017 |
-| TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recaluclation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | Oct. 2017 |
+| TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | Oct. 2017 |
+| TPS validation workflow with range shifter | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE when the RS geometry overlap with the DICOM image| Open | Ludovic De Marzi | Oct. 2017 |
 
 # List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
-
-# Missing Tools
-* A tool to deal with the geometrical overlap between a range shifter and a CT image has been identified.
-The pair David Sarrut/Ludovic De Marzi will work on development/Validation aspects of this tool.
 
 # Release plan and future developments:
 ### Release plan
