@@ -36,7 +36,7 @@ Further releases will include carbon ion functionalities and other features.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Adam? David B. (with student) | Oct. 2017 |
 | TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Done (Pull request #12 -GateContrib)	| Loïc Grevillot | Oct. 2017 |
-| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | On-going	| Hermann Fuchs | Oct. 2017 |
+| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | Open 	| Hermann Fuchs | Oct. 2017 |
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Erik/Marie | Oct. 2017 |
 | TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | Oct. 2017 |
 | TPS validation workflow with range shifter | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE when the RS geometry overlap with the DICOM image| Open | Ludovic De Marzi | Oct. 2017 |
