@@ -25,8 +25,8 @@ Further releases will include carbon ion functionalities and other features.
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | To be investigated and fixed | Adam? David B. (with student) | Oct. 2017 |
-| TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Pull request #138 | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
-| | Absolute calibration in MU| | Pull request #138 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
+| TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Done (Pull request #138) | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
+| | Absolute calibration in MU| | Done (Pull request #138) | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
 | | JASON file implementation| | Open | new feature | David Sarrut/David Boersma | Oct. 2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Open | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
 | RangeShifter overlap on CT geometries | new (Ludo input) | - | Open | David S. will follow-up some proposals from Brest group | David Sarrut | Oct. 2017 |
@@ -34,7 +34,7 @@ Further releases will include carbon ion functionalities and other features.
 # List of validation tests for release 1.0
 | Test Name | Type of test | Description | Status | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Pull request #12 (GateContrib)	| Loïc Grevillot | Oct. 2017 |
+| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Done (Pull request #12 -GateContrib)	| Loïc Grevillot | Oct. 2017 |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | Adam? David B. (with student) | Oct. 2017 |
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| Erik/Marie | Oct. 2017 |
 | TPS validation workflow | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE | Open | Alessio Elia | Oct. 2017 |
