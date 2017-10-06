@@ -22,14 +22,14 @@ Further releases will include carbon ion functionalities and other features.
 # List of GATE functionalities to revise for release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
 
-| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Proposals | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| HU to density/composition | interpolation issue | #37 | Open | To be investigated and fixed | Adam? David B. (with student) | Oct. 2017 |
-| TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Done (Pull request #138) | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
-| | Absolute calibration in MU| | Done (Pull request #138) | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
-| | JASON file implementation| | Open | new feature | David Sarrut/David Boersma | Oct. 2017 |
-| DoseToWater conversion | code cleaning for all particles till Protons | #104 | Done  (Pull request #144) | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
-| RangeShifter overlap on CT geometries | new (Ludo input) | - | Open | David S. will follow-up some proposals from Brest group | David Sarrut | Oct. 2017 |
+| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
+| TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | 1 | Done (Pull request #138) | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
+| TPSPencilBeam source modeling | Absolute calibration in MU | | Done (Pull request #138) | 1 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
+| DoseToWater conversion | code cleaning for all particles till Protons | #104 | Done  (Pull request #144) | 1 | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
+| RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
+| HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | Oct. 2017 |
+| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | Oct. 2017 |
 
 # List of validation tests for release 1.0
 | Test Name | Type of test | Description | Status | Who? | Deadline |
