@@ -36,7 +36,7 @@ Further releases will include carbon ion functionalities and other features.
 
 # List of validation tests required for release 1.0
 | Test Name | Type of test | Description | Status | priority | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Done (Pull request #12 -GateContrib)	| 1 | Loïc Grevillot | Oct. 2017 |
 | DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | Open 	| 1 | Hermann Fuchs | Oct. 2017 |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | 1 | Adam? David B. (with student) | Oct. 2017 |
