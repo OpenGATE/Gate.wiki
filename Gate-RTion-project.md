@@ -20,6 +20,8 @@ Further releases will include carbon ion functionalities and other features.
 | UCL / UCLH | London | UK | Andrea Gutierrez, Vasilis Rompokos, Tracy Underwood |
 
 # List of GATE functionalities which have been revised for the release 1.0
+| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
 | TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Done (Pull request #138) | 1 | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
 | TPSPencilBeam source modeling | Absolute calibration in MU | | Done (Pull request #138) | 1 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
