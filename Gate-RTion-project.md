@@ -19,15 +19,16 @@ Further releases will include carbon ion functionalities and other features.
 | The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
 | UCL / UCLH | London | UK | Andrea Gutierrez, Vasilis Rompokos, Tracy Underwood |
 
-# List of GATE functionalities to revise for release 1.0
+# List of GATE functionalities which have been revised for the release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
-
-| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Done (Pull request #138) | 1 | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
 | TPSPencilBeam source modeling | Absolute calibration in MU | | Done (Pull request #138) | 1 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Done  (Pull request #144) | 1 | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
 | RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
+
+# List of GATE functionalities which should be revised for the release 2.0
+| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | Oct. 2017 |
 | TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | Oct. 2017 |
 
