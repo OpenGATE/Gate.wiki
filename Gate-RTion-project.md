@@ -25,7 +25,7 @@ Further releases will include carbon ion functionalities and other features.
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | 1 | Done (Pull request #138) | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
-| TPSPencilBeam source modeling | Absolute calibration in MU | | Done (Pull request #138) | 1 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
+| TPSPencilBeam source modeling | Absolute calibration in MU | | 1 | Done (Pull request #138) | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
 | DoseToWater conversion | code cleaning for all particles till Protons | #104 | Done  (Pull request #144) | 1 | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
 | RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | Oct. 2017 |
