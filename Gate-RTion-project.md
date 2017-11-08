@@ -18,6 +18,7 @@ Further releases will include carbon ion functionalities and other features.
 | CAL	| Nice	| France	| Marie Vidal	|
 | The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
 | UCL / UCLH | London | UK | Andrea Gutierrez, Vasilis Rompokos, Tracy Underwood |
+| CREATIS lab | Lyon | France | David Sarrut |
 
 # List of GATE functionalities which have been revised for the release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
