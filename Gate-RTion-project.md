@@ -12,8 +12,8 @@ Further releases will include carbon ion functionalities and other features.
 # List of involved clinical facilities and users
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
-| MedAustron/MedUniv | Wiener Neustadt/Wien	| Austria	| Loïc Grevillot, Alessio Elia, Antonio Carlino, Hermann Fuchs |
-| Skandion	| Uppsala	| Sweden	| David Boersma, Erik Almhagen |
+| MedAustron/MedUniv | Wiener Neustadt/Wien	| Austria	| Loïc Grevillot, Alessio Elia, Marta Bolsa, Hermann Fuchs, David Boersma |
+| Skandion	| Uppsala	| Sweden	| Erik Almhagen |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
 | The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
