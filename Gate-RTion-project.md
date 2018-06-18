@@ -34,7 +34,7 @@ Further releases will include carbon ion functionalities and other features.
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
-| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
+| TPSPencilBeam source modeling | JSON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
 
 # List of validation tests required for release 1.0
 | Test Name | Type of test | Description | Status | priority | Who? | Deadline |
