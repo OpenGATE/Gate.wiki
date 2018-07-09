@@ -37,10 +37,10 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 # Preliminary list of GATE functionalities which could be revised for the release 2.0
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
-| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
 | RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
 | Nozzle geometry rotation with TPS source | - | - | -  | 1 | TBD | TBD | TBD |
+| HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
+| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
 
 # List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
