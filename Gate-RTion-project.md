@@ -7,12 +7,12 @@ We are currently about 6 different ion therapy centers using, or about to use, G
 3. Developing guidelines for clinical users on how to implement GATE into the clinical routine using the provided tools
 
 # Release plan and future developments:
+### GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Gate/tree/GateRTion)
+Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_EMZ
 ### Release plan
 * GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
 * GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
 
-# GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Gate/tree/GateRTion)
-configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_EMZ
 
 # List of involved clinical facilities and users
 | LIBT facility |	City	| Country	| Representatives |
@@ -29,14 +29,14 @@ configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
-| TPSPencilBeam source modeling | JSON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
+| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
 | RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
 
-# List of validation tests required for release 1.0
+# List of validation tests available or under development
 | Test Name | Type of test | Description | Status | priority | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | Done (Pull request #12 -GateContrib)	| 1 | Loïc Grevillot | Oct. 2017 |
-| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | Open 	| 1 | Hermann Fuchs | Oct. 2017 |
+| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion/TPSPencilBeamSource)	| 1 | Loïc Grevillot | Oct. 2017 |
+| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | [Available](https://github.com/OpenGATE/GateContrib/pulls) 	| 1 | Marta Bolsa | Oct. 2017 |
 | CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | 1 | Adam? David B. (with student) | Dec. 2017 |
 | Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| 1 | Erik/Marie | Dec. 2017 |
 | TPS validation workflow with range shifter | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE when the RS geometry overlap with the DICOM image| Open | 1 | Ludovic De Marzi | Dec. 2017 |
