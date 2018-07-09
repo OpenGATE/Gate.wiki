@@ -6,8 +6,12 @@ We are currently about 6 different ion therapy centers using, or about to use, G
 2. Providing a collection of tools necessary for the clinical users to interface GATE with the clinical environment
 3. Developing guidelines for clinical users on how to implement GATE into the clinical routine using the provided tools
 
-We plan to release the first version of GATE-RTion by the end of 2017 with all proton functionalities validated. 
-Further releases will include carbon ion functionalities and other features.
+GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Gate/tree/GateRTion)
+
+# Release plan and future developments:
+### Release plan
+* GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
+* GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
 
 # List of involved clinical facilities and users
 | LIBT facility |	City	| Country	| Representatives |
@@ -23,18 +27,13 @@ Further releases will include carbon ion functionalities and other features.
 # List of GATE functionalities which have been revised for the release 1.0
 ### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
 ### Physics-builder: QBBC_EMZ
-| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| TPSPencilBeam source modeling | Rotational issues between beam and Couch | #84 | Done (Pull request #138) | 1 | Step1. proposal to remove couch rotation from the TPS source, so that TPS-source only account for gantry rotation, as images can be rotated anyhow. | Loïc Grevillot  | Oct. 2017 |
-| TPSPencilBeam source modeling | Absolute calibration in MU | | Done (Pull request #138) | 1 | new feature / code cleaning | Loïc Grevillot | Oct. 2017 |
-| DoseToWater conversion | code cleaning for all particles till Protons | #104 | Done  (Pull request #144) | 1 | To be investigated and fixed | Hermann Fuchs | Oct. 2017 |
-| RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
 
-# List of GATE functionalities which should be revised for the release 2.0
+# List of GATE functionalities which could be revised for the release 2.0
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
 | TPSPencilBeam source modeling | JSON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
+| RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
 
 # List of validation tests required for release 1.0
 | Test Name | Type of test | Description | Status | priority | Who? | Deadline |
@@ -49,15 +48,9 @@ Further releases will include carbon ion functionalities and other features.
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
 https://public.kitware.com/open-regate/index.php/Main_Page
 
-# Release plan and future developments:
-### Release plan
-The proposed release plan below provides only the main objectives:
-* GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
-* GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
 ### Future developments
 New functionalities provided by the members of the OpenGATE collaboration will be available in the standard GATE release, however they will only be part of a new GATE-RTion release if clinical user interest is raised and common effort agreed with the uses to validate the features.
 The developments listed below have been identified of potentially interest for the clinical users in future: 
 * RBE modeling and implementation of the MKM model (Lydia Maigne)
 * 4D simulations including 4D CT and 4D treatment delivery (David Boersma) 
 
-## ## 
