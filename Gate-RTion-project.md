@@ -6,12 +6,13 @@ We are currently about 6 different ion therapy centers using, or about to use, G
 2. Providing a collection of tools necessary for the clinical users to interface GATE with the clinical environment
 3. Developing guidelines for clinical users on how to implement GATE into the clinical routine using the provided tools
 
-GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Gate/tree/GateRTion)
-
 # Release plan and future developments:
 ### Release plan
 * GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
 * GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
+
+# GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Gate/tree/GateRTion)
+configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_EMZ
 
 # List of involved clinical facilities and users
 | LIBT facility |	City	| Country	| Representatives |
@@ -24,11 +25,7 @@ GATE-RTion release1.0 available! [GATE-RTion1.0!](https://github.com/OpenGATE/Ga
 | UCL / UCLH | London | UK | Andrea Gutierrez, Vasilis Rompokos, Tracy Underwood |
 | CREATIS lab | Lyon | France | David Sarrut |
 
-# List of GATE functionalities which have been revised for the release 1.0
-### Configuration: GATEv8.0 (develop branch), GEANT4-10.3, ROOTv6.08.06
-### Physics-builder: QBBC_EMZ
-
-# List of GATE functionalities which could be revised for the release 2.0
+# Preliminary list of GATE functionalities which could be revised for the release 2.0
 | Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
