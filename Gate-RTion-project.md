@@ -29,7 +29,7 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 | MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot |
 | Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
 | ACMIT | Wienner Neustadt | Austria | David Boersma |
-| The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
+| The Christie NHS Foundation Trust | Manchster	| UK	| Adam Aitkenhead |
 | UCL / UCLH | London | UK | Andrew Gosling |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
