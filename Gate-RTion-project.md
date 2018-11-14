@@ -15,15 +15,17 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 * GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
 
 
-# List of involved clinical facilities and users
+# List of involved clinical facilities and partners
 | LIBT facility |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
-| MedAustron/MedUniv | Wiener Neustadt/Wien	| Austria	| Loïc Grevillot, Alessio Elia, Marta Bolsa, Hermann Fuchs, David Boersma |
-| Skandion	| Uppsala	| Sweden	| Erik Almhagen |
+| MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot |
+| Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
+| ACMIT | Wienner Neustadt | Austria | David Boersma |
+| The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
+| UCL / UCLH | London | UK | Andrew Gosling |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
-| The Christie Fundation Trust	| Manchster	| UK	| Adam Aitkenhead |
-| UCL / UCLH | London | UK | Andrea Gutierrez, Vasilis Rompokos, Tracy Underwood |
+| Skandion	| Uppsala	| Sweden	| Erik Almhagen |
 | CREATIS lab | Lyon | France | David Sarrut |
 
 # List of validation tests available or under development
