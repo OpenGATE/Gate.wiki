@@ -29,10 +29,10 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 | CREATIS lab | Lyon | France | David Sarrut |
 
 # List of validation tests available
-| Test Name | Type of test | Description | Status | priority | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion)	| 1 | Loïc Grevillot | Oct. 2017 |
-| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion) 	| 1 | Marta Bolsa | Oct. 2017 |
+| Test Name | Type of test | Description | Status |
+| ------------- | ------------- | ------------- | ------------- |
+| TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion)	|
+| DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion) 	|
 
 # List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
