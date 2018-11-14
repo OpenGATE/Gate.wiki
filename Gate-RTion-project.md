@@ -13,7 +13,15 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 ### Release plan
 * GATE-RTion V 1.0: all necessary features for dosimetric applications in Light Ion Beam Therapy facilities equipped with the Pencil Beam Scanning delivery technique for Protons + a set of Tools for the user
 * GATE-RTion V2.0: Extension of V1.0 to carbon ion delivery
+### Examples of potential future developments
+New functionalities provided by the members of the OpenGATE collaboration will be available in the standard GATE release, however they will only be part of a new GATE-RTion release if clinical user interest is raised and common effort agreed with the uses to validate the features.
+The developments listed below have been identified of potentially interest for the clinical users in future: 
+* RBE modeling and implementation of the MKM model (Lydia Maigne)
+* 4D simulations including 4D CT and 4D treatment delivery (David Boersma) 
 
+# List of available Tools
+The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
+https://public.kitware.com/open-regate/index.php/Main_Page
 
 # List of involved clinical facilities and partners
 | LIBT facility |	City	| Country	| Representatives |
@@ -34,13 +42,5 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 | TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion)	|
 | DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion) 	|
 
-# List of available Tools
-The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
-https://public.kitware.com/open-regate/index.php/Main_Page
 
-### Future developments
-New functionalities provided by the members of the OpenGATE collaboration will be available in the standard GATE release, however they will only be part of a new GATE-RTion release if clinical user interest is raised and common effort agreed with the uses to validate the features.
-The developments listed below have been identified of potentially interest for the clinical users in future: 
-* RBE modeling and implementation of the MKM model (Lydia Maigne)
-* 4D simulations including 4D CT and 4D treatment delivery (David Boersma) 
 
