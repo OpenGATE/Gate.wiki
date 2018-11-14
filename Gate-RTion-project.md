@@ -28,22 +28,11 @@ Configuration: GEANT4-10.3, ROOTv6.08.06, Physics-builder: QBBC_EMZ or QGSP_BIC_
 | Skandion	| Uppsala	| Sweden	| Erik Almhagen |
 | CREATIS lab | Lyon | France | David Sarrut |
 
-# List of validation tests available or under development
+# List of validation tests available
 | Test Name | Type of test | Description | Status | priority | Who? | Deadline |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | TPSPencilBeam source | Functional testing (acceptance)	| Verifying that the spot positions at isocenter and number of particles delivered are as planned; and that the beam optics and energy properties are as set in the source file. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion)	| 1 | Loïc Grevillot | Oct. 2017 |
 | DoseActor | Functional testing (acceptance)	| Verifying that the energy/dose/dose-to-water are scored correctly for non-voxelized and voxelized geometries. | [Available](https://github.com/OpenGATE/GateContrib/tree/master/GATE-RTion) 	| 1 | Marta Bolsa | Oct. 2017 |
-| CT modeling |	Functional testing (acceptance)	| Verifying the correspondance between HUs and tissue compositions and densities | Open | 1 | Adam? David B. (with student) | Dec. 2017 |
-| Patient positionning | Functional testing (acceptance) | Verifying that DICOM image can be adjusted correctly in terms of pitch/roll/jaw and translations x/y/z | Open	| 1 | Erik/Marie | Dec. 2017 |
-| TPS validation workflow with range shifter | Functional testing (acceptance) | Validation of the TPS plan recalculation workflow based on a treatment plan exported from the TPS and simulated into GATE when the RS geometry overlap with the DICOM image| Open | 1 | Ludovic De Marzi | Dec. 2017 |
-
-# Preliminary list of GATE functionalities which could be revised for the release 2.0
-| Functionality	| Current issue	| Ticket (GitHub bug tracker) | Status | Priority | Proposals | Who? | Deadline |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| RangeShifter overlap on CT geometries | new (Ludo input) | - | Done | 1 | David S. propsoed a new actor | David Sarrut | Oct. 2017 |
-| Nozzle geometry rotation with TPS source | - | - | -  | 1 | TBD | TBD | TBD |
-| HU to density/composition | interpolation issue | #37 | Open | 2 | To be investigated and fixed | Adam? David B. (with student) | TBD |
-| TPSPencilBeam source modeling | JASON file implementation| | Open | 2 | new feature | David Sarrut/David Boersma | TBD |
 
 # List of available Tools
 The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will be used to share and document all necessary Tools, including guidelines.
