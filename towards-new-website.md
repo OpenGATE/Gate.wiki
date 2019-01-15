@@ -8,5 +8,6 @@
   * past meetings + minutes and PDF
 
 1. Documentation
+  * presentations, training materials
 
 Main pages: event (meetings, workshop etc)
