@@ -9,6 +9,7 @@
   * past meetings + minutes and PDF
 
 3. Documentation
-  * presentations, training materials
+  * presentations, training materials, wiki
+  * publications
 
-Main page: event (meetings, workshop etc)
+Main page: mailing list, event (meetings, workshop etc)
