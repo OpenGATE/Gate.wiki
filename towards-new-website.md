@@ -1,4 +1,4 @@
 
-1 - Software
-2 - Collaboration
-3 - Documentation
+1. Software
+1. Collaboration
+1. Documentation
