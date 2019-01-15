@@ -7,4 +7,6 @@
 * merge 
 * test
 * tag 
-* enjoy
+* enjoy 
+
+Release date: 14/02 -> 15/02 morning 
