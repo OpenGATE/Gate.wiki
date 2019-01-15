@@ -10,6 +10,6 @@
 
 3. Documentation
   * presentations, training materials, wiki
-  * publications
+  * publications, awards
 
 Main page: mailing list, event (meetings, workshop etc)
