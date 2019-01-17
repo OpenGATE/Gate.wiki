@@ -5,6 +5,7 @@
 * cmake check root 6 
 * inform email 25/01 morning 
 * merge 
+* log (list of modifications)
 * test
 * tag 
 * enjoy 
