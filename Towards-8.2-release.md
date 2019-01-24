@@ -9,6 +9,13 @@
 * [ ] inform email 25/01 morning 
 * [ ] merge 
 * [ ] log (list of modifications)
+  * New actor to compute muMap ([PR 209](https://github.com/OpenGATE/Gate/pull/209))
+  * New actor Proton Nuclear Information ([PR 206](https://github.com/OpenGATE/Gate/pull/206))
+  * New actor NN-ARF ([PR 197](https://github.com/OpenGATE/Gate/pull/197))
+  * New actor multi material thermal ([PR 195](https://github.com/OpenGATE/Gate/pull/195))
+  * New actor Neutron Track Length Estimator (NTLE)([PR 193](https://github.com/OpenGATE/Gate/pull/193))
+  * New actor X ray phase contrast ([PR 170](https://github.com/OpenGATE/Gate/pull/170))
+  * Several bug corrections and update
 * [ ] test benchmarks
 * [ ] change version number in source code
 * [ ] tag 
