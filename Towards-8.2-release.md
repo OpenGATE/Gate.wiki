@@ -8,6 +8,7 @@
   * [ ] material DB consistency [#181](https://github.com/OpenGATE/Gate/issues/181)
   * [ ] cmake: version  [#186](https://github.com/OpenGATE/Gate/issues/186)
   * [ ] cmake: add test to check if root >= 6 
+  * [ ] cmake: make GPU open hidden 
 * [X] inform email 25/01 morning 
 * [ ] merge 
 * [ ] log (list of modifications)
