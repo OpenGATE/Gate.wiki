@@ -24,5 +24,6 @@
 * [ ] tag 
 * [ ] new wiki page 
 * [ ] enjoy 
+* [ ] Virtual Machine (Maxime)
 
 Release date: 14/02 -> 15/02 morning 
