@@ -6,7 +6,7 @@
   * [ ] [PR 205](https://github.com/OpenGATE/Gate/pull/205) Phase space float/double
   * [X] [PR 212](https://github.com/OpenGATE/Gate/pull/212) fluence actor. Doc done.
   * [ ] material DB consistency [#181](https://github.com/OpenGATE/Gate/issues/181)
-  * [ ] material DB consistency [#186](https://github.com/OpenGATE/Gate/issues/186)
+  * [ ] cmake: version  [#186](https://github.com/OpenGATE/Gate/issues/186)
   * [ ] cmake: add test to check if root >= 6 
 * [X] inform email 25/01 morning 
 * [ ] merge 
