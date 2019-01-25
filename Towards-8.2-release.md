@@ -22,6 +22,7 @@
 * [ ] test benchmarks
 * [ ] change version number in source code + develop version
 * [ ] tag 
+* [ ] new wiki page 
 * [ ] enjoy 
 
 Release date: 14/02 -> 15/02 morning 
