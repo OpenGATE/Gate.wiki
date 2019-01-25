@@ -20,7 +20,7 @@
   * New actor X ray phase contrast ([PR 170](https://github.com/OpenGATE/Gate/pull/170))
   * Several bug corrections and update
 * [ ] test benchmarks
-* [ ] change version number in source code
+* [ ] change version number in source code + develop version
 * [ ] tag 
 * [ ] enjoy 
 
