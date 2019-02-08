@@ -5,7 +5,7 @@ GateTools: associated python scripts and tools for GATE.
 - official name: `GateTools` ? other ideas ?
 
 - single python package: `pip install gatetools`
-  - dependences (auto) : `sitk` `itk` `uproot` `dicom` `numpy` `matplotlib` etc
+  - dependencies (auto) : `sitk` `itk` `uproot` `pydicom` `numpy` `matplotlib` `click` etc
   - source code in OpenGate github as a third repo (GateTools), along with Gate and GateContrib
   - only 'official' tools here. User contributions will be in GateContrib (and may use this package as a module)
   - ideally with associated tests
