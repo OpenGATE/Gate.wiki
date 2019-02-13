@@ -3,7 +3,7 @@
 * [X] test Geant4 10.5 (compilation only)
 * [ ] issues / pull request
   * [X] [PR 209](https://github.com/OpenGATE/Gate/pull/209) muMap. Need doc.
-  * [ ] [PR 205](https://github.com/OpenGATE/Gate/pull/205) Phase space float/double
+  * [X] [PR 205](https://github.com/OpenGATE/Gate/pull/205) Phase space float/double
   * [X] [PR 212](https://github.com/OpenGATE/Gate/pull/212) fluence actor. Doc done.
   * [ ] material DB consistency [#181](https://github.com/OpenGATE/Gate/issues/181)
   * [ ] cmake: version  [#186](https://github.com/OpenGATE/Gate/issues/186)
@@ -19,8 +19,8 @@
   * New actor Neutron Track Length Estimator (NTLE)([PR 193](https://github.com/OpenGATE/Gate/pull/193))
   * New actor X ray phase contrast ([PR 170](https://github.com/OpenGATE/Gate/pull/170))
   * Several bug corrections and update
-* [ ] test benchmarks
-* [ ] change version number in source code + develop version
+* [X] test benchmarks
+* [X] change version number in source code + develop version
 * [ ] tag 
 * [ ] new wiki page 
 * [ ] enjoy 
