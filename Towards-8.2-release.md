@@ -5,13 +5,13 @@
   * [X] [PR 209](https://github.com/OpenGATE/Gate/pull/209) muMap. Need doc.
   * [X] [PR 205](https://github.com/OpenGATE/Gate/pull/205) Phase space float/double
   * [X] [PR 212](https://github.com/OpenGATE/Gate/pull/212) fluence actor. Doc done.
-  * [ ] material DB consistency [#181](https://github.com/OpenGATE/Gate/issues/181)
-  * [ ] cmake: version  [#186](https://github.com/OpenGATE/Gate/issues/186)
-  * [ ] cmake: add test to check if root >= 6 
-  * [ ] cmake: make GPU open hidden 
+  * [ ] material DB consistency [#181](https://github.com/OpenGATE/Gate/issues/181) -> postponed to next release
+  * [ ] cmake: version  [#186](https://github.com/OpenGATE/Gate/issues/186)-> postponed to next release
+  * [ ] cmake: add test to check if root >= 6 -> postponed to next release
+  * [ ] cmake: make GPU open hidden -> postponed to next release
 * [X] inform email 25/01 morning 
-* [ ] merge 
-* [ ] log (list of modifications)
+* [X] merge 
+* [X] log (list of modifications)
   * New actor to compute muMap ([PR 209](https://github.com/OpenGATE/Gate/pull/209))
   * New actor Proton Nuclear Information ([PR 206](https://github.com/OpenGATE/Gate/pull/206))
   * New actor NN-ARF ([PR 197](https://github.com/OpenGATE/Gate/pull/197))
@@ -22,7 +22,7 @@
 * [X] test benchmarks
 * [X] change version number in source code + develop version
 * [ ] tag 
-* [ ] new wiki page 
+* [X] new wiki page 
 * [ ] enjoy 
 * [ ] Virtual Machine (Maxime)
 
