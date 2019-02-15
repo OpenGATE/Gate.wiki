@@ -23,7 +23,7 @@
 * [X] change version number in source code + develop version
 * [X] tag 
 * [X] new wiki page 
-* **[X] enjoy **
+* [X] **enjoy**
 * [ ] Virtual Machine (Maxime)
 
 Release date: 14/02 -> 15/02 morning 
