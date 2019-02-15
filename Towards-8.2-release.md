@@ -21,9 +21,9 @@
   * Several bug corrections and update
 * [X] test benchmarks
 * [X] change version number in source code + develop version
-* [ ] tag 
+* [X] tag 
 * [X] new wiki page 
-* [ ] enjoy 
+* **[X] enjoy **
 * [ ] Virtual Machine (Maxime)
 
 Release date: 14/02 -> 15/02 morning 
