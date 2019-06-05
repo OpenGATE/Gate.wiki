@@ -27,14 +27,17 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 | LIBT facility/Partner |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
 | MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot |
-| Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
-| ACMIT | Wienner Neustadt | Austria | David Boersma |
 | The Christie NHS Foundation Trust | Manchster	| UK	| Adam Aitkenhead |
 | UCLH | London | UK | Andrew Gosling |
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
 | Skandion	| Uppsala	| Sweden	| Erik Almhagen |
+| ACMIT | Wienner Neustadt | Austria | David Boersma |
+| Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
 | CREATIS lab | Lyon | France | David Sarrut |
+| LPC | Clermont-Ferrand | France | Lydia Maigne |
+| PAN | Krakow | Poland | Antoni Rucinski |
+
 
 # List of validation tests available
 | Test Name | Type of test | Description | Status |
