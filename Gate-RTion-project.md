@@ -36,6 +36,7 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 
 # List of involved clinical facilities and partners
 | LIBT facility/Partner |	City	| Country	| Representatives |
+| ------------- | ------------- | ------------- | ------------- |
 | ACMIT | Wienner Neustadt | Austria | David Boersma |
 | Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
 | CREATIS lab | Lyon | France | David Sarrut |
