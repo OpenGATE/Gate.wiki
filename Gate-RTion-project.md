@@ -24,7 +24,7 @@ The Open Resources for GATE Monte Carlo simulations (Open-ReGate) platform will 
 https://public.kitware.com/open-regate/index.php/Main_Page
 
 # List of involved clinical facilities and partners
-| LIBT facility |	City	| Country	| Representatives |
+| LIBT facility/Partner |	City	| Country	| Representatives |
 | ------------- | ------------- | ------------- | ------------- |
 | MedAustron | Wiener Neustadt	| Austria	| Loïc Grevillot |
 | Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
