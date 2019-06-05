@@ -32,6 +32,8 @@ https://public.kitware.com/open-regate/index.php/Main_Page
 | CPO	| Orsay	| France	| Ludovic De Marzi |
 | CAL	| Nice	| France	| Marie Vidal	|
 | Skandion	| Uppsala	| Sweden	| Erik Almhagen |
+| LIBT facility/Partner |	City	| Country	| Representatives |
+| ------------- | ------------- | ------------- | ------------- |
 | ACMIT | Wienner Neustadt | Austria | David Boersma |
 | Medical University of Vienna | Vienna | Austria | Hermann Fuchs |
 | CREATIS lab | Lyon | France | David Sarrut |
