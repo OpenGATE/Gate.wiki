@@ -1,4 +1,4 @@
-- [ ] #1 Isotope can be created in GateMaterialDB
+- [ ] #1 Isotope can be created in GateMaterialDB [#246](https://github.com/OpenGATE/Gate/pull/246)
 - [ ] #2 Units tests
 - [ ] #3 New PET sources (ortho-positronium)
 - [X] #4 G4 verbose output now optional : [#249](https://github.com/OpenGATE/Gate/pull/249)
