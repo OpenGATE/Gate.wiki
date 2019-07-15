@@ -1,11 +1,10 @@
-
 - [ ] #1 Isotope can be created in GateMaterialDB
 - [ ] #2 Units tests
 - [ ] #3 New PET sources (ortho-positronium)
 - [ ] #4 G4 verbose output now optional
 - [ ] #5 Improve DoseActor for Z/LET
 - [ ] #6 Remove Root dependencies
-- [ ] #7 Roadmap to multi-thread version
+- [ ] #7 Roadmap to multi-thread version ([first version](https://docs.google.com/document/d/1_MSDtxwziBp1UgGucOtcHYSFqcpGKTH4eMDBYDHTbCU/edit?ts=5d1ccc38))
 
 Others ideas 
 - python job splitter/merger (project in gatetools)
