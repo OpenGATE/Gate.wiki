@@ -4,7 +4,7 @@ With Geant4 10.6
 1. merge branches and PR. In branch [v9.0](https://github.com/OpenGATE/Gate/tree/v9.0)
 2. ask people for additional modification (J-PET, etc)
 3. check if some issues can be completed.
-4. remove compilation warning
+4. remove compilation warning (OSX)
 5. add Compton Camera module + doc + GateContrib
 4. Tests and benchmarks
 5. Tag and release
