@@ -1,7 +1,7 @@
 
 With Geant4 10.6
 
-1. merge branches and PR. In branch [v9.0](https://github.com/OpenGATE/Gate/tree/v9.0)
+1. merge branches and PR. In branch [v9.0](https://github.com/OpenGATE/Gate/tree/v9.0). Mostly done.
 2. ask people for additional modification (J-PET, etc)
 3. check if some issues can be completed.
 4. remove compilation warning (OSX)
