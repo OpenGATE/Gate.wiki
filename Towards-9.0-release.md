@@ -10,6 +10,7 @@ With Geant4 10.6
 
 Release notes
 * ComptonCamera module FIXME 
+* 
 * [PR #233](https://github.com/OpenGATE/Gate/pull/233) Read number of primaries per run in a file
 * [PR #232](https://github.com/OpenGATE/Gate/pull/232) GateEnergySpectrumActor bug correction
 * [PR #228](https://github.com/OpenGATE/Gate/pull/228) GateEnergySpectrumActor option
